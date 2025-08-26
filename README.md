@@ -1,0 +1,2 @@
+# HexSoftwares_Covid-19_-DataAnalysis
+The Covid-19 Data Analysis Project using Python involves collecting and analyzing real-time data on Covid-19 cases, recoveries, and fatalities from various sources.  It utilizes libraries like Pandas, NumPy, and Matplotlib for data manipulation, cleaning, and visualization. The project aims to identify patterns, trends, and correlations ..
